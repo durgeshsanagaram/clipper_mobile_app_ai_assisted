@@ -79,7 +79,7 @@ flowchart LR
 | 1 · Specify | Product intent | `pencil-design/PRD.md` | Screen specs + design tokens |
 | 2 · Design | PRD | Pencil MCP / Figma MCP | Home, Clip Detail, New Clip |
 | 3 · Build | Design data via MCP | Claude Code CLI | `clipper-expo/` React Native screens |
-| 4 · Validate | Running web build | `/chrome` + Playwright | Screenshot diff vs. spec → iterate |
+| 4 · Validate | Running web build | `/chrome` + Playwright | Screenshot diff vs. spec → iterate 
 
 ### Repository layout
 
